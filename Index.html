@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!--
+Observações gerais:
+- Faltam <!DOCTYPE html> e a tag <html lang="pt-BR"> envolvendo todo o documento (boa prática/SEO/a11y).
+- Em HTML5, apenas <head> e <body> devem ser filhos de <html>. Aqui há elementos fora de <body> (ex.: <header>, <div>, <form>).
+- Considere adicionar <meta name="viewport" content="width=device-width, initial-scale=1"> para responsividade.
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <title>TRABALHO</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Boa prática: manter CSS externo; ok. -->
+    <script defer src="JavaScript.js"></script>
+    <!-- 'defer' é adequado; atenção à capitalização do arquivo (sistemas case-sensitive). -->
+</head>
+
+<!--
+Este <header> está FORA do <body>. Em HTML válido, <header> deve ficar dentro de <body>.
+-->
+<header>
+    <!-- Título principal (H1) ok; estilo inline poderia ir para o CSS. -->
+    <h1 style="text-align: center">CURRICULO DIDADICO</h1>
+    <!-- Evento inline acopla JS ao HTML; preferível addEventListener no JS (não-intrusivo). -->
+    <button type="button"
+    onclick="alternarTema()">Alternar Tema</button>
+    <!-- Hierarquia de títulos salta de h1 para h3/h4; ideal manter sequência (h1->h2->h3...). -->
+    <h3 style="text-align: left">JORGE DOULINHA RIBEIRA</h3>
+    <h4 style="text-align: left">45 anos</h4>
+</header>
+
+<body>
+        <!-- Texto introdutório ok; poderia estar dentro de <main>. -->
+        <p>Olá! Sou estudante de Engenharia de Software e este é meu currículo em HTML puro, criado para o Trabalho Prático 1.</p>
+        <p>Gosto de desenvolvimento web e estou praticando os elementos básicos de HTML5.</p>
+        <!-- target="_blank" com rel="noopener" = bom para segurança/performance. -->
+        <p>Veja também meu perfil:
+         <a href="https://github.com/" target="_blank" rel="noopener">github.com/seu-usuario</a></p>
+         <!-- <a> sem href não é link clicável; se não houver destino, use só <img> ou <figure>. -->
+         <a><img src="hq2.jpg" alt="jorge maromba" style="float: right; margin-right: 300px;"></a>
+         <!-- Sugestão: alt mais descritivo conforme contexto; considerar loading="lazy" via HTML5. -->
+
+    <div>
+        <h3>habilidades:</h3>
+        <!-- <ol> implica ordem/importância sequencial; se não houver ordem, preferir <ul>. -->
+        <ol type="1">
+            <li>abdominal segurando thais carla</li>
+            <li>estorquir gatinhas</li>
+        </ol>
+        <!-- type="disc" é de apresentação (legado); hoje é melhor estilizar via CSS. -->
+        <ul type="disc">
+            <li>alfabetizado</li>
+            <li>fluente em picanha</li>
+        </ul>
+    </div>
+</body>
+
+<!--
+Este <div> está FORA do <body>. Para HTML válido, mover para dentro do <body>.
+-->
+<div>
+    <table>
+        <!-- Considere <caption> descritivo e <thead>/<tbody> para acessibilidade. -->
+        <tr>
+            <!-- scope="col" nos <th> ajuda leitores de tela. -->
+            <th>trabalho</th>
+            <th>tempo</th>
+            <th>inicio</th>
+        </tr>
+        <tr>
+            <td>cocadeiro</td>
+            <td>3 anos</td>
+            <td>1987</td>
+        </tr>
+        <tr>
+            <td>tenente</td>
+            <td>10 anos</td>
+            <td>1990</td>
+        </tr>
+    </table>
+</div>
+
+<!--
+Este <form> também está FORA do <body>. Ideal mantê-lo dentro do <main>/<body>.
+-->
+<form>
+    <!-- label sem 'for' e input sem 'id' dificultam acessibilidade; adicionar 'name' para backend. -->
+    <label>campo de texto:</label>
+    <input type="text"><br>
+    <label>campo de email:</label>
+    <input type="email"><br>
+    <label>campo de selecao:</label>
+    
+    <select>
+        <option value="1">1</option>
+        <option value="2">2</option>   
+    </select>
+    <!-- Botão submit ok; se houver envio real, definir action/method. -->
+    <button type="submit">enviar</button>
+</form>
+<footer>
+    <!-- Footer fora do <body>; ideal mantê-lo dentro do <body>. -->
+    <p>Obrigado por visitar meu currículo!</p>
+    <p>Contato:
+
+</html>
+
+<!--FERNANDO-->
+<head>
+    <meta charset="UTF-8">
+    <title>TRABALHO</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Boa prática: manter CSS externo; ok. -->
+    <script defer src="JavaScript.js"></script>
+    <!-- 'defer' é adequado; atenção à capitalização do arquivo (sistemas case-sensitive). -->
+</head>
+
+<!--
+Este <header> está FORA do <body>. Em HTML válido, <header> deve ficar dentro de <body>.
+-->
+<header>
+    <!-- Título principal (H1) ok; estilo inline poderia ir para o CSS. -->
+    <h1 style="text-align: center">CURRICULO DIDADICO</h1>
+    <!-- Evento inline acopla JS ao HTML; preferível addEventListener no JS (não-intrusivo). -->
+    <button type="button"
+    onclick="alternarTema()">Alternar Tema</button>
+    <!-- Hierarquia de títulos salta de h1 para h3/h4; ideal manter sequência (h1->h2->h3...). -->
+    <h3 style="text-align: left">FERNANDO CORDEIRO DA SILVA</h3>
+    <h4 style="text-align: left">32 anos</h4>
+</header>
+
+<body>
+        <!-- Texto introdutório ok; poderia estar dentro de <main>. -->
+        <p>Olá! Sou estudante de Engenharia de Software, formado em curso superior de tecnologia em automação industrial.</p>
+        <p>Sou programador de sistema de automação industrial.</p>
+        <!-- target="_blank" com rel="noopener" = bom para segurança/performance. -->
+        <p>Veja também meu perfil:
+         <a href="https://github.com/" target="_blank" rel="noopener">github.com/seu-usuario</a></p>
+         <!-- <a> sem href não é link clicável; se não houver destino, use só <img> ou <figure>. -->
+         <a>
+        <img src="fernando.jpg" alt="Fernando Cordeiro da Silva" style="float: right; margin-right: 300px; width: 400px; height: auto;">
+        </a>
+         <!-- Sugestão: alt mais descritivo conforme contexto; considerar loading="lazy" via HTML5. -->
+
+    <div>
+        <h3>habilidades:</h3>
+        <!-- <ol> implica ordem/importância sequencial; se não houver ordem, preferir <ul>. -->
+        <ol type="1">
+            <li>Programação CLPs Siemens</li>
+            <li>Programador de sistema de supervisório</li>
+        </ol>
+        <!-- type="disc" é de apresentação (legado); hoje é melhor estilizar via CSS. -->
+        <ul type="disc">
+            <li>Atualmente trabalhando na empresa Neodent</li>
+            <li>Faço parte da equipe de Engenharia de manutenção</li>
+        </ul>
+    </div>
+</body>
+
+<!--
+Este <div> está FORA do <body>. Para HTML válido, mover para dentro do <body>.
+-->
+<div>
+    <table>
+        <!-- Considere <caption> descritivo e <thead>/<tbody> para acessibilidade. -->
+        <tr>
+            <!-- scope="col" nos <th> ajuda leitores de tela. -->
+            <th>Trabalho</th>
+            <th>tempo</th>
+            <th>inicio</th>
+        </tr>
+        <tr>
+            <td>Manutenção Industrial</td>
+            <td>3 anos</td>
+            <td>2022</td>
+        </tr>
+        <tr>
+            <td>Eletrotécnica</td>
+            <td>5 anos</td>
+            <td>2017</td>
+        </tr>
+    </table>
+</div>
+
+<!--
+Este <form> também está FORA do <body>. Ideal mantê-lo dentro do <main>/<body>.
+-->
+<form>
+    <!-- label sem 'for' e input sem 'id' dificultam acessibilidade; adicionar 'name' para backend. -->
+    <label>campo de texto:</label>
+    <input type="text"><br>
+    <label>campo de email:</label>
+    <input type="email"><br>
+    <label>campo de selecao:</label>
+    
+    <select>
+        <option value="1">1</option>
+        <option value="2">2</option>   
+    </select>
+    <!-- Botão submit ok; se houver envio real, definir action/method. -->
+    <button type="submit">enviar</button>
+</form>
+<footer>
+    <!-- Footer fora do <body>; ideal mantê-lo dentro do <body>. -->
+    <p>Obrigado por visitar meu currículo!</p>
+    <p>Contato:
+
+</html>
+<div>
+
+</div>
+<!--ARTHUR-->
+
+-->
+<header>
+    <!-- Título principal (H1) ok; estilo inline poderia ir para o CSS. -->
+    <h1 style="text-align: center">CURRICULO DIDADICO</h1>
+    <!-- Evento inline acopla JS ao HTML; preferível addEventListener no JS (não-intrusivo). -->
+    <button type="button"
+    onclick="alternarTema()">Alternar Tema</button>
+    <!-- Hierarquia de títulos salta de h1 para h3/h4; ideal manter sequência (h1->h2->h3...). -->
+    <h3 style="text-align: left">ARTHUR SOUZA MELO</h3>
+    <h4 style="text-align: left">19 ANOS</h4>
+</header>
+
+<body>
+        <!-- Texto introdutório ok; poderia estar dentro de <main>. -->
+        <p>Olá! Sou estudante de Engenharia de Software procuro me profissionalizar em ser full stack.</p>
+        <p>irei criar minha propria empresa focada 100% em desenvolvimento de IA.</p>
+        <!-- target="_blank" com rel="noopener" = bom para segurança/performance. -->
+        <p>Veja também meu perfil:
+         <a href="https://github.com/" target="_blank" rel="noopener">github.com/seu-usuario</a></p>
+         <!-- <a> sem href não é link clicável; se não houver destino, use só <img> ou <figure>. -->
+         <a><img src="arthur.jpg" alt="Fernando Cordeiro da Silva" style="float: right; margin-right: 300px; width: 400px; height: auto;">
+        </a>
+         <!-- Sugestão: alt mais descritivo conforme contexto; considerar loading="lazy" via HTML5. -->
+
+    <div>
+        <h3>habilidades:</h3>
+        <!-- <ol> implica ordem/importância sequencial; se não houver ordem, preferir <ul>. -->
+        <ol type="1">
+            <li>pacote office completo</li>
+            <li>AUTOcad</li>
+        </ol>
+        <!-- type="disc" é de apresentação (legado); hoje é melhor estilizar via CSS. -->
+        <ul type="disc">
+            <li>desenhar</li>
+            <li>profissional em vôlei</li>
+        </ul>
+    </div>
+</body>
+
+<!--
+Este <div> está FORA do <body>. Para HTML válido, mover para dentro do <body>.
+-->
+<div>
+    <table>
+        <!-- Considere <caption> descritivo e <thead>/<tbody> para acessibilidade. -->
+        <tr>
+            <!-- scope="col" nos <th> ajuda leitores de tela. -->
+            <th>trabalho</th>
+            <th>tempo</th>
+            <th>inicio</th>
+        </tr>
+        <tr>
+            <td>auxiliar de engenheiro civil</td>
+            <td>2 anos</td>
+            <td>2022</td>
+        </tr>
+        <tr>
+            <td>garçom</td>
+            <td>3 anos</td>
+            <td>2019</td>
+        </tr>
+    </table>
+</div>
+
+<!--
+Este <form> também está FORA do <body>. Ideal mantê-lo dentro do <main>/<body>.
+-->
+<form>
+    <!-- label sem 'for' e input sem 'id' dificultam acessibilidade; adicionar 'name' para backend. -->
+    <label>campo de texto:</label>
+    <input type="text"><br>
+    <label>campo de email:</label>
+    <input type="email"><br>
+    <label>campo de selecao:</label>
+    
+    <select>
+        <option value="1">1</option>
+        <option value="2">2</option>   
+    </select>
+    <!-- Botão submit ok; se houver envio real, definir action/method. -->
+    <button type="submit">enviar</button>
+</form>
+<footer>
+    <!-- Footer fora do <body>; ideal mantê-lo dentro do <body>. -->
+    <p>Obrigado por visitar meu currículo!</p>
+    <p>Contato:
+
+</html>
+
+<div>
+
+</div>
+<!--ALLAN-->
+
+-->
+<header>
+    <!-- Título principal (H1) ok; estilo inline poderia ir para o CSS. -->
+    <h1 style="text-align: center">CURRICULO DIDADICO</h1>
+    <!-- Evento inline acopla JS ao HTML; preferível addEventListener no JS (não-intrusivo). -->
+    <button type="button"
+    onclick="alternarTema()">Alternar Tema</button>
+    <!-- Hierarquia de títulos salta de h1 para h3/h4; ideal manter sequência (h1->h2->h3...). -->
+    <h3 style="text-align: left">ALLAN JONSON SCHEERER</h3>
+    <h4 style="text-align: left">22 anos</h4>
+</header>
+
+<body>
+        <!-- Texto introdutório ok; poderia estar dentro de <main>. -->
+        <p>Olá! Sou estudante de Engenharia de Software e procuro utilizar este conhecimento em projetos particulares.</p>
+        <p>Gosto de saber mais sobre a área da tecnologia.</p>
+        <!-- target="_blank" com rel="noopener" = bom para segurança/performance. -->
+        <p>Veja também meu perfil:
+         <a href="https://github.com/" target="_blank" rel="noopener">github.com/seu-usuario</a></p>
+         <!-- <a> sem href não é link clicável; se não houver destino, use só <img> ou <figure>. -->
+         <a><img src="allan.jpg" alt="Fernando Cordeiro da Silva" style="float: right; margin-right: 300px; width: 400px; height: auto;"></a>
+         <!-- Sugestão: alt mais descritivo conforme contexto; considerar loading="lazy" via HTML5. -->
+
+    <div>
+        <h3>habilidades:</h3>
+        <!-- <ol> implica ordem/importância sequencial; se não houver ordem, preferir <ul>. -->
+        <ol type="1">
+            <li>Conhecimento em Forex</li>
+            <li>Inglês intermediário</li>
+            <li>Alemão básico</li>
+        </ol>
+        <!-- type="disc" é de apresentação (legado); hoje é melhor estilizar via CSS. -->
+        <ul type="disc">
+            <li>Cursando inglês na Wiseup</li>
+            <li>Cursando Power BI na Seduc</li>
+        </ul>
+    </div>
+</body>
+
+<!--
+Este <div> está FORA do <body>. Para HTML válido, mover para dentro do <body>.
+-->
+<div>
+    <table>
+        <!-- Considere <caption> descritivo e <thead>/<tbody> para acessibilidade. -->
+        <tr>
+            <!-- scope="col" nos <th> ajuda leitores de tela. -->
+            <th>trabalho</th>
+            <th>tempo</th>
+            <th>inicio</th>
+        </tr>
+        <tr>
+            <td>Militar</td>
+            <td>1 ano</td>
+            <td>2022</td>
+        </tr>
+        <tr>
+            <td>Instrutor de Forex</td>
+            <td>1 ano</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Gerente de estoque</td>
+            <td>2 anos</td>
+            <td>2024</td>
+        </tr>
+    </table>
+</div>
+
+<!--
+Este <form> também está FORA do <body>. Ideal mantê-lo dentro do <main>/<body>.
+-->
+<form>
+    <!-- label sem 'for' e input sem 'id' dificultam acessibilidade; adicionar 'name' para backend. -->
+    <label>campo de texto:</label>
+    <input type="text"><br>
+    <label>campo de email:</label>
+    <input type="email"><br>
+    <label>campo de selecao:</label>
+    
+    <select>
+        <option value="1">1</option>
+        <option value="2">2</option>   
+    </select>
+    <!-- Botão submit ok; se houver envio real, definir action/method. -->
+    <button type="submit">enviar</button>
+</form>
+<footer>
+    <!-- Footer fora do <body>; ideal mantê-lo dentro do <body>. -->
+    <p>Obrigado por visitar meu currículo!</p>
+    <p>Contato:
+
+</html>
