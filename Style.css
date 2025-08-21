@@ -1,0 +1,53 @@
+/*Tema escuro*/
+.tema-escuro {
+    background-color: #222;
+    color: #f2f2f2;
+}
+.tema-escuro .bloco {
+    border-color: #666;
+}
+/* Estilo global para todo o site */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* fonte */
+  font-size: 18px; /* tamanho de texto global */
+  color: #222; /* cor do texto */
+  line-height: 1.6; /* espaçamento entre linhas */
+  margin-left: 300px; /* espaçamento de 300px à esquerda */
+  margin-top: 16px;   /* mantém margem em cima */
+  margin-right: 16px; /* mantém margem à direita */
+  margin-bottom: 16px; /* mantém margem embaixo */
+  background-color: #f9f9f9; /* cor de fundo clara */
+
+}
+
+/* Ajuste global para títulos */
+h1 {
+  font-size: 36px;
+  color: #b10202; /* vermelho escuro */
+}
+
+h2 {
+  font-size: 28px;
+  color: #333;
+}
+
+h3 {
+  font-size: 22px;
+  color: #555;
+}
+
+/* Ajuste global para parágrafos */
+p {
+  font-size: 18px;
+  color: #222;
+}
+
+/* Links */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
